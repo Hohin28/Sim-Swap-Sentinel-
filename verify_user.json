@@ -1,0 +1,10 @@
+{
+  "simActivationDate": "2025-08-24",
+  "safe_zones": [
+    {
+      "name": "Thiagaraja College of Engineering",
+      "lat": 9.9079,
+      "lon": 78.1023
+    }
+  ]
+}

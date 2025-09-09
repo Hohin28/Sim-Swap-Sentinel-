@@ -1,0 +1,5 @@
+Scenario,UserID,SimSwapStatus,Location,ExpectedOutcome
+Normal Login,user_normal,FALSE,"Home (Safe Zone)",Allow
+Traveling User,user_normal,FALSE,"New City",Biometric Auth
+Confirmed SIM Swap,user_fraudster,TRUE,"Anywhere",Block
+Fraudster in Hotspot,user_normal,FALSE,"Fraud Hotspot 1",Biometric Auth or Block
