@@ -1,6 +1,8 @@
 SIM Swap Sentinel 🛡️ A Proactive Fraud Prevention System for Internet Banking
 
 SIM Swap Sentinel is a full-stack prototype developed by Team HACKEYS for the Hackathon 2025, organized by the Department of Information Technology, Thiagarajar College of Engineering, Madurai, under the IEEE CIS Sponsored Outreach Program. Our project addresses the critical cybersecurity threat of SIM swap fraud under the theme of "Advanced Emitter Location Intelligence."
+<img width="1430" height="804" alt="image-44" src="https://github.com/user-attachments/assets/71d1b47e-d09d-439e-804b-60c60c801120" />
+
 
 🚩 The Problem Traditional One-Time Passwords (OTPs) sent via SMS are a cornerstone of banking security. However, they are critically vulnerable to SIM swap attacks, where a fraudster hijacks a user's phone number. In this scenario, the OTP becomes a weapon, sent directly to the attacker. Our system provides a proactive security layer that detects this fraud before an OTP is even sent.
 
